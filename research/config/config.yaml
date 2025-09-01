@@ -1,0 +1,31 @@
+# 構造的セレンディピティ発見システム設定ファイル
+
+# ファイルパス設定
+dataset:
+  raw_dir: "../../dataset/"
+  raw_file_pattern: "team*.json" # 読み込むrawデータのファイル名パターン（team_*とteam*の両方に対応）
+  nodes_path: "dataset/processed/nodes.csv"
+  edges_path: "dataset/processed/edges.csv"
+
+results:
+  step1_embedding_output: "results/step1_trigger/node_embeddings.pt"
+  step1_candidates_output: "results/step1_trigger/trigger_candidates.csv"
+  step2_patterns_output: "results/step2_bisociation/structural_patterns.json"
+
+# Step1: Trigger検知モジュール設定
+step1:
+  sbert_model: "all-MiniLM-L6-v2"
+  embedding_dim: 384
+  h2gcn:
+    epochs: 50  # テスト用に軽量化
+    learning_rate: 0.01
+    negative_sampling_ratio: 2 # テスト用に軽量化
+  evaluation:
+    top_k_probability: 20  # テスト用に軽量化
+    top_k_structural: 20   # テスト用に軽量化
+
+# Step2: Bisociation抽出モジュール設定
+step2:
+  k_hop: 2
+  gspan:
+    min_support_percentage: 5 # 最小支持度（%）

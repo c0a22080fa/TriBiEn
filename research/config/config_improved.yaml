@@ -1,0 +1,28 @@
+dataset:
+  edges_path: dataset/processed/edges.csv
+  nodes_path: dataset/processed/nodes.csv
+  raw_dir: dataset/raw/
+  raw_file_pattern: team*.json
+results:
+  step1_candidates_output: results/step1_trigger/trigger_candidates_improved.csv
+  step1_embedding_output: results/step1_trigger/node_embeddings.pt
+  step2_patterns_output: results/step2_bisociation/structural_patterns.json
+step1:
+  embedding_dim: 384
+  evaluation:
+    min_probability_threshold: 0.1
+    min_structural_threshold: 0.05
+    top_k_probability: 200
+    top_k_structural: 200
+  h2gcn:
+    dropout: 0.3
+    epochs: 300
+    hidden_dim: 128
+    learning_rate: 0.003
+    negative_sampling_ratio: 10
+    num_layers: 3
+  sbert_model: all-MiniLM-L6-v2
+step2:
+  gspan:
+    min_support_percentage: 3
+  k_hop: 2

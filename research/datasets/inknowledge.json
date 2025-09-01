@@ -1,0 +1,4934 @@
+{
+  "metadata": {
+    "description": "全チーム統合データ",
+    "total_teams": 10,
+    "creation_date": "2025-07-23"
+  },
+  "nodes": [
+    {
+      "id": "team10_R0",
+      "type": "Requirement",
+      "label": "高尾山をより楽しみたい",
+      "original_id": "R0",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_R1",
+      "type": "Requirement",
+      "label": "高尾山を楽しく登りたい",
+      "original_id": "R1",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_R2",
+      "type": "Requirement",
+      "label": "高尾山を登頂後も／周辺で楽しみたい",
+      "original_id": "R2",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_F1",
+      "type": "Function",
+      "label": "高尾山現地情報・解説提供",
+      "original_id": "F1",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_F2",
+      "type": "Function",
+      "label": "高尾山イベント・AR案内",
+      "original_id": "F2",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_F3",
+      "type": "Function",
+      "label": "来訪インセンティブ(スタンプ/ポイント/クーポン)",
+      "original_id": "F3",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_F4",
+      "type": "Function",
+      "label": "高尾山周辺詳細マップ表示",
+      "original_id": "F4",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_F5",
+      "type": "Function",
+      "label": "交通情報・所要時間表示",
+      "original_id": "F5",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_F6",
+      "type": "Function",
+      "label": "周辺施設口コミ・特産情報表示",
+      "original_id": "F6",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_M1",
+      "type": "Means",
+      "label": "高尾山の説明を表示",
+      "original_id": "M1",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_M2",
+      "type": "Means",
+      "label": "高尾山のイベント情報が見れる",
+      "original_id": "M2",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_M3",
+      "type": "Means",
+      "label": "ARによる案内",
+      "original_id": "M3",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_M4",
+      "type": "Means",
+      "label": "スタンプラリー(電子)",
+      "original_id": "M4",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_M5",
+      "type": "Means",
+      "label": "登攀ポイントを取得できる",
+      "original_id": "M5",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_M6",
+      "type": "Means",
+      "label": "飲食で使用可能なクーポンを発行",
+      "original_id": "M6",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_M7",
+      "type": "Means",
+      "label": "高尾山周辺の詳細地図を表示",
+      "original_id": "M7",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_M8",
+      "type": "Means",
+      "label": "交通情報や店までの時間を表示",
+      "original_id": "M8",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_M9",
+      "type": "Means",
+      "label": "周辺施設/店の口コミや特産情報を表示",
+      "original_id": "M9",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_L1",
+      "type": "Resource",
+      "label": "QRコード",
+      "original_id": "L1",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_L2",
+      "type": "Resource",
+      "label": "電子御札/御朱印(推定)",
+      "original_id": "L2",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_L3",
+      "type": "Resource",
+      "label": "電子スタンプ",
+      "original_id": "L3",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_L4",
+      "type": "Resource",
+      "label": "タブレット/ペーパーディスプレイ",
+      "original_id": "L4",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_L5",
+      "type": "Resource",
+      "label": "ARカード",
+      "original_id": "L5",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_L6",
+      "type": "Resource",
+      "label": "スマートフォン",
+      "original_id": "L6",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_L7",
+      "type": "Resource",
+      "label": "スマホカメラ",
+      "original_id": "L7",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_L8",
+      "type": "Resource",
+      "label": "ウェブサイト",
+      "original_id": "L8",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_L9",
+      "type": "Resource",
+      "label": "ウェブアプリ",
+      "original_id": "L9",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_L10",
+      "type": "Resource",
+      "label": "サーバ用PC",
+      "original_id": "L10",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_L11",
+      "type": "Resource",
+      "label": "ノートPC",
+      "original_id": "L11",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_L12",
+      "type": "Resource",
+      "label": "レンタルサーバー/クラウド",
+      "original_id": "L12",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_L13",
+      "type": "Resource",
+      "label": "高尾山周辺マップデータ",
+      "original_id": "L13",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_L14",
+      "type": "Resource",
+      "label": "GPS",
+      "original_id": "L14",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_L15",
+      "type": "Resource",
+      "label": "周辺施設口コミ・特産データ",
+      "original_id": "L15",
+      "team_id": "team10"
+    },
+    {
+      "id": "team10_L16",
+      "type": "Resource",
+      "label": "交通情報データ(路線,運行,所要時間)",
+      "original_id": "L16",
+      "team_id": "team10"
+    },
+    {
+      "id": "team_01_R1",
+      "type": "Requirement",
+      "label": "大学側がケアアプリの存在を知らせてくれる",
+      "desc": "大学・キャリアセンター経由で学生に情報が届くこと",
+      "original_id": "R1",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_R2",
+      "type": "Requirement",
+      "label": "企業側が学生就職動向情報を提供",
+      "desc": "地域企業が学生ニーズを把握・共有",
+      "original_id": "R2",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_R3",
+      "type": "Requirement",
+      "label": "八王子市民から地域アドバンテージを得たい",
+      "desc": "地元ならではの知見・強みを就活に活かす",
+      "original_id": "R3",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_R4",
+      "type": "Requirement",
+      "label": "新社会人向け八王子就活・ビジネスマッチング支援",
+      "desc": "地域就職を促進する統合サービス",
+      "original_id": "R4",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_R5",
+      "type": "Requirement",
+      "label": "八王子に住む人の声を就活に活用したい",
+      "desc": "生活者視点の情報を意思決定に反映",
+      "original_id": "R5",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_F1",
+      "type": "Function",
+      "label": "就職・企業情報の収集",
+      "desc": "地域企業情報を得る",
+      "original_id": "F1",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_F2",
+      "type": "Function",
+      "label": "地域企業との接点形成",
+      "desc": "学生と企業が直接つながる場",
+      "original_id": "F2",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_F3",
+      "type": "Function",
+      "label": "学生プロフィール共有",
+      "desc": "学生側情報を企業に提示",
+      "original_id": "F3",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_F4",
+      "type": "Function",
+      "label": "社会人経験知アクセス",
+      "desc": "OB/OGや市民の知見を得る",
+      "original_id": "F4",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_F5",
+      "type": "Function",
+      "label": "インターン・求人活用",
+      "desc": "募集情報を収集し活かす",
+      "original_id": "F5",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_F6",
+      "type": "Function",
+      "label": "地域アドバンテージ可視化",
+      "desc": "八王子特有の価値や魅力を示す",
+      "original_id": "F6",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_F7",
+      "type": "Function",
+      "label": "ビジネスマッチング支援",
+      "desc": "学生と企業をマッチング",
+      "original_id": "F7",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_F8",
+      "type": "Function",
+      "label": "企業レビュー／評価活用",
+      "desc": "利用者の声で企業理解を深める",
+      "original_id": "F8",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_M1",
+      "type": "Means",
+      "label": "八王子特化就活アプリ",
+      "desc": "地域就活情報を集約するモバイル／Webアプリ",
+      "original_id": "M1",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_M2",
+      "type": "Means",
+      "label": "求人スケジュール表示",
+      "desc": "収集求人をタイムライン化し表示",
+      "original_id": "M2",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_M3",
+      "type": "Means",
+      "label": "就活・進路相談イベント／座談会",
+      "desc": "社会人・企業・学生の交流イベント",
+      "original_id": "M3",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_M4",
+      "type": "Means",
+      "label": "企業紹介動画配信",
+      "desc": "地域企業を動画で紹介",
+      "original_id": "M4",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_M5",
+      "type": "Means",
+      "label": "企業インタビュー記事化",
+      "desc": "取材記事で企業理解促進",
+      "original_id": "M5",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_M6",
+      "type": "Means",
+      "label": "地域企業SNS発信取り込み",
+      "desc": "既存SNS投稿をプラットフォームに集約",
+      "original_id": "M6",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_M7",
+      "type": "Means",
+      "label": "インターン体験記投稿／Q&A",
+      "desc": "体験談共有と質問応答",
+      "original_id": "M7",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_M8",
+      "type": "Means",
+      "label": "学生プロフィール作成UI",
+      "desc": "スキル・資格・活動履歴の入力／公開",
+      "original_id": "M8",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_M9",
+      "type": "Means",
+      "label": "LINE公式連携",
+      "desc": "LINE経由で情報配信・応答",
+      "original_id": "M9",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_M10",
+      "type": "Means",
+      "label": "スタンプ／ポイント動機づけ",
+      "desc": "活動参加をポイント化",
+      "original_id": "M10",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_M11",
+      "type": "Means",
+      "label": "双方向掲示板・コミュニティ",
+      "desc": "学生・企業・市民が投稿できる場",
+      "original_id": "M11",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_HR1",
+      "type": "ResourceHuman",
+      "label": "OB/OG卒業生",
+      "avail": "medium",
+      "original_id": "HR1",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_HR2",
+      "type": "ResourceHuman",
+      "label": "地域社会人協力者",
+      "avail": "medium",
+      "original_id": "HR2",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_HR3",
+      "type": "ResourceHuman",
+      "label": "企業担当者(人事/広報)",
+      "avail": "high",
+      "original_id": "HR3",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_HR4",
+      "type": "ResourceHuman",
+      "label": "学生ユーザー",
+      "avail": "high",
+      "original_id": "HR4",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_HR5",
+      "type": "ResourceHuman",
+      "label": "開発・運営チーム",
+      "avail": "low",
+      "original_id": "HR5",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_IR1",
+      "type": "ResourceInfo",
+      "label": "企業データベース",
+      "avail": "high",
+      "original_id": "IR1",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_IR2",
+      "type": "ResourceInfo",
+      "label": "インターン体験談データ",
+      "avail": "medium",
+      "original_id": "IR2",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_IR3",
+      "type": "ResourceInfo",
+      "label": "求人・就活イベント情報",
+      "avail": "high",
+      "original_id": "IR3",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_IR4",
+      "type": "ResourceInfo",
+      "label": "学生プロフィールデータ",
+      "avail": "high",
+      "original_id": "IR4",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_IR5",
+      "type": "ResourceInfo",
+      "label": "地場産業・地域活動情報",
+      "avail": "medium",
+      "original_id": "IR5",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_IR6",
+      "type": "ResourceInfo",
+      "label": "企業レビュー投稿データ",
+      "avail": "medium",
+      "original_id": "IR6",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_TR1",
+      "type": "ResourceTech",
+      "label": "通知システム",
+      "avail": "high",
+      "original_id": "TR1",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_TR2",
+      "type": "ResourceTech",
+      "label": "チャット/メッセージ機能",
+      "avail": "high",
+      "original_id": "TR2",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_TR3",
+      "type": "ResourceTech",
+      "label": "検索機能",
+      "avail": "high",
+      "original_id": "TR3",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_TR4",
+      "type": "ResourceTech",
+      "label": "マッチングアルゴリズム",
+      "avail": "medium",
+      "original_id": "TR4",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_TR5",
+      "type": "ResourceTech",
+      "label": "画像・動画投稿基盤",
+      "avail": "high",
+      "original_id": "TR5",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_TR6",
+      "type": "ResourceTech",
+      "label": "UI/UX設計要素",
+      "avail": "high",
+      "original_id": "TR6",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_TR7",
+      "type": "ResourceTech",
+      "label": "セキュリティ・認証基盤",
+      "avail": "medium",
+      "original_id": "TR7",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_TR8",
+      "type": "ResourceTech",
+      "label": "LINE連携API",
+      "avail": "medium",
+      "original_id": "TR8",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_FR1",
+      "type": "ResourceFinance",
+      "label": "運営費",
+      "avail": "low",
+      "original_id": "FR1",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_FR2",
+      "type": "ResourceFinance",
+      "label": "広告・スポンサー費",
+      "avail": "low",
+      "original_id": "FR2",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_FR3",
+      "type": "ResourceFinance",
+      "label": "助成金・補助金",
+      "avail": "low",
+      "original_id": "FR3",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_PR1",
+      "type": "ResourcePhysical",
+      "label": "イベント会場",
+      "avail": "medium",
+      "original_id": "PR1",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_PR2",
+      "type": "ResourcePhysical",
+      "label": "撮影・録音設備",
+      "avail": "medium",
+      "original_id": "PR2",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_CN1",
+      "type": "Constraint",
+      "label": "ユーザー安全性・情報保護",
+      "original_id": "CN1",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_CN2",
+      "type": "Constraint",
+      "label": "個人情報プライバシー遵守",
+      "original_id": "CN2",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_01_CN3",
+      "type": "Constraint",
+      "label": "地域性維持(八王子特化)",
+      "original_id": "CN3",
+      "team_id": "team_01"
+    },
+    {
+      "id": "team_02_R1",
+      "type": "Requirement",
+      "label": "1つのアプリでプランの予約・管理・決済が完了する",
+      "original_id": "R1",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_R2",
+      "type": "Requirement",
+      "label": "一日のプランをすべて決めてくれる",
+      "original_id": "R2",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_R3",
+      "type": "Requirement",
+      "label": "事前にしておきたい予約や自由なアクティビティ（遊び）",
+      "original_id": "R3",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_F1",
+      "type": "Function",
+      "label": "入場料決済の簡略化",
+      "original_id": "F1",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_F2",
+      "type": "Function",
+      "label": "施設プランの一括予約・管理",
+      "original_id": "F2",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_F3",
+      "type": "Function",
+      "label": "当日の条件に合わせたプラン調整",
+      "original_id": "F3",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_F4",
+      "type": "Function",
+      "label": "スケジュール調整",
+      "original_id": "F4",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_F5",
+      "type": "Function",
+      "label": "トラブル管理",
+      "original_id": "F5",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_F6",
+      "type": "Function",
+      "label": "当日キャンセル代替案",
+      "original_id": "F6",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_F7",
+      "type": "Function",
+      "label": "緊急プラン更新",
+      "original_id": "F7",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_M1",
+      "type": "Means",
+      "label": "アプリ内決済",
+      "original_id": "M1",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_M2",
+      "type": "Means",
+      "label": "プラン終了後の満足度フィードバック",
+      "original_id": "M2",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_M3",
+      "type": "Means",
+      "label": "家族の身体的特徴への対応",
+      "original_id": "M3",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_M4",
+      "type": "Means",
+      "label": "予算に合うプランの提案",
+      "original_id": "M4",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_M5",
+      "type": "Means",
+      "label": "子供料金の代理支払",
+      "original_id": "M5",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_M6",
+      "type": "Means",
+      "label": "実家情報入力による1日プラン紹介",
+      "original_id": "M6",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_M7",
+      "type": "Means",
+      "label": "年齢層人気プランの把握",
+      "original_id": "M7",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_M8",
+      "type": "Means",
+      "label": "遊びたいカテゴリーからのおすすめ",
+      "original_id": "M8",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_M9",
+      "type": "Means",
+      "label": "天候を加味したプラン提案",
+      "original_id": "M9",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_M10",
+      "type": "Means",
+      "label": "混雑・渋滞予測",
+      "original_id": "M10",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_M11",
+      "type": "Means",
+      "label": "事故・怪我への対応",
+      "original_id": "M11",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_M12",
+      "type": "Means",
+      "label": "当日キャンセル時の代替案提示",
+      "original_id": "M12",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_M13",
+      "type": "Means",
+      "label": "急なプラン変更への対応",
+      "original_id": "M13",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_L1",
+      "type": "Resource",
+      "label": "GPSで近くの病院情報",
+      "original_id": "L1",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_L2",
+      "type": "Resource",
+      "label": "各レジャーサービスと連携",
+      "original_id": "L2",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_L3",
+      "type": "Resource",
+      "label": "各決済サービスと連携",
+      "original_id": "L3",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_L4",
+      "type": "Resource",
+      "label": "GPSなどでの時間管理",
+      "original_id": "L4",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_L5",
+      "type": "Resource",
+      "label": "保険（旅行保険）",
+      "original_id": "L5",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_L6",
+      "type": "Resource",
+      "label": "データ解析・ターゲット層分析",
+      "original_id": "L6",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_L7",
+      "type": "Resource",
+      "label": "家族のユーザーデータ",
+      "original_id": "L7",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_L8",
+      "type": "Resource",
+      "label": "各施設のユニバーサルデザイン状況データ",
+      "original_id": "L8",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_02_L9",
+      "type": "Resource",
+      "label": "交通情報・天気情報",
+      "original_id": "L9",
+      "team_id": "team_02"
+    },
+    {
+      "id": "team_03_R1",
+      "type": "Requirement",
+      "label": "安全な遊びが欲しい",
+      "desc": "子供が安全に遊べる環境を確保したい保護者の最上位要求",
+      "original_id": "R1",
+      "team_id": "team_03"
+    },
+    {
+      "id": "team_03_R2",
+      "type": "Requirement",
+      "label": "子供の安否を知る",
+      "desc": "子供が安全か所在はどこかを把握したい",
+      "original_id": "R2",
+      "team_id": "team_03"
+    },
+    {
+      "id": "team_03_F1",
+      "type": "Function",
+      "label": "子どもの位置確認",
+      "desc": "子供が指定エリアにいるか把握",
+      "original_id": "F1",
+      "team_id": "team_03"
+    },
+    {
+      "id": "team_03_F2",
+      "type": "Function",
+      "label": "遠隔監視・映像確認",
+      "desc": "映像で状況を確認する",
+      "original_id": "F2",
+      "team_id": "team_03"
+    },
+    {
+      "id": "team_03_F3",
+      "type": "Function",
+      "label": "画像認識所在通知",
+      "desc": "画像から子供を識別して所在を通知",
+      "original_id": "F3",
+      "team_id": "team_03"
+    },
+    {
+      "id": "team_03_M1",
+      "type": "Means",
+      "label": "登録で所在判定",
+      "desc": "登録情報で子供がその場所にいるか判断",
+      "original_id": "M1",
+      "team_id": "team_03"
+    },
+    {
+      "id": "team_03_M2",
+      "type": "Means",
+      "label": "監視カメラ×インターネット連携",
+      "desc": "監視カメラ映像をネット経由で参照",
+      "original_id": "M2",
+      "team_id": "team_03"
+    },
+    {
+      "id": "team_03_M5",
+      "type": "Means",
+      "label": "画像認識で居場所通知",
+      "desc": "映像を解析して子供位置を通知",
+      "original_id": "M5",
+      "team_id": "team_03"
+    },
+    {
+      "id": "team_03_L1",
+      "type": "Resource",
+      "label": "GPS",
+      "priority": "high",
+      "original_id": "L1",
+      "team_id": "team_03"
+    },
+    {
+      "id": "team_03_L2",
+      "type": "Resource",
+      "label": "データベース/位置情報",
+      "priority": "high",
+      "original_id": "L2",
+      "team_id": "team_03"
+    },
+    {
+      "id": "team_03_L3",
+      "type": "Resource",
+      "label": "子供識別データ",
+      "priority": "high",
+      "original_id": "L3",
+      "team_id": "team_03"
+    },
+    {
+      "id": "team_03_L4",
+      "type": "Resource",
+      "label": "監視カメラ",
+      "priority": "high",
+      "original_id": "L4",
+      "team_id": "team_03"
+    },
+    {
+      "id": "team_03_L5",
+      "type": "Resource",
+      "label": "メールソフト",
+      "priority": "low",
+      "original_id": "L5",
+      "team_id": "team_03"
+    },
+    {
+      "id": "team_03_L6",
+      "type": "Resource",
+      "label": "セキュリティ",
+      "priority": "high",
+      "original_id": "L6",
+      "team_id": "team_03"
+    },
+    {
+      "id": "team_03_L7",
+      "type": "Resource",
+      "label": "インターネット接続",
+      "priority": "medium",
+      "original_id": "L7",
+      "team_id": "team_03"
+    },
+    {
+      "id": "team_03_L8",
+      "type": "Resource",
+      "label": "時間データ/タイムスタンプ",
+      "priority": "unknown",
+      "original_id": "L8",
+      "team_id": "team_03"
+    },
+    {
+      "id": "team_04_R1",
+      "type": "Requirement",
+      "label": "ちょっといい暮らしをしながら少ない時間で安いものを探したい",
+      "original_id": "R1",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_R2",
+      "type": "Requirement",
+      "label": "必要なものの価格比較や安売り情報の提供",
+      "original_id": "R2",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_F1",
+      "type": "Function",
+      "label": "クーポン情報の提示",
+      "original_id": "F1",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_F2",
+      "type": "Function",
+      "label": "店舗価格情報提供",
+      "original_id": "F2",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_F3",
+      "type": "Function",
+      "label": "SNSやレシピによる料理提案",
+      "original_id": "F3",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_F4",
+      "type": "Function",
+      "label": "セール・イベント情報配信",
+      "original_id": "F4",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_F5",
+      "type": "Function",
+      "label": "おすすめスポット案内",
+      "original_id": "F5",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_F6",
+      "type": "Function",
+      "label": "安売り・特売情報収集",
+      "original_id": "F6",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_F7",
+      "type": "Function",
+      "label": "各店舗のポイント管理",
+      "original_id": "F7",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_M1",
+      "type": "Means",
+      "label": "八王子市内で使えるクーポン配信アプリ",
+      "original_id": "M1",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_M2",
+      "type": "Means",
+      "label": "スーパーや飲食店の価格情報通知",
+      "original_id": "M2",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_M3",
+      "type": "Means",
+      "label": "SNS映えレシピ提案",
+      "original_id": "M3",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_M4",
+      "type": "Means",
+      "label": "娯楽施設やサービス情報のイベント案内",
+      "original_id": "M4",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_M5",
+      "type": "Means",
+      "label": "新しい八王子のおすすめスポット紹介",
+      "original_id": "M5",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_M6",
+      "type": "Means",
+      "label": "ジャンル別価格比較サービス",
+      "original_id": "M6",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_M7",
+      "type": "Means",
+      "label": "ポイント一括管理",
+      "original_id": "M7",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_L1",
+      "type": "Resource",
+      "label": "クーポン（バーコード）",
+      "original_id": "L1",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_L2",
+      "type": "Resource",
+      "label": "過去の商品の価格データ",
+      "original_id": "L2",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_L3",
+      "type": "Resource",
+      "label": "各店舗の情報提供",
+      "original_id": "L3",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_L4",
+      "type": "Resource",
+      "label": "AI（レシピデータ）",
+      "original_id": "L4",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_L5",
+      "type": "Resource",
+      "label": "位置情報（アプリ内地図・スマートフォンGPS）",
+      "original_id": "L5",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_L6",
+      "type": "Resource",
+      "label": "口コミデータ",
+      "original_id": "L6",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_L7",
+      "type": "Resource",
+      "label": "データ解析（価格変動解析）",
+      "original_id": "L7",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_L8",
+      "type": "Resource",
+      "label": "各店舗のポイントカード情報",
+      "original_id": "L8",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_04_L9",
+      "type": "Resource",
+      "label": "商品在庫情報",
+      "original_id": "L9",
+      "team_id": "team_04"
+    },
+    {
+      "id": "team_05_R1",
+      "type": "Requirement",
+      "label": "安くて自由な移動手段が欲しい",
+      "original_id": "R1",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_R2",
+      "type": "Requirement",
+      "label": "ドライバーと利用者の目的地が近い者同士がマッチする",
+      "original_id": "R2",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_R3",
+      "type": "Requirement",
+      "label": "免許証登録でドライバーの資格を確認したい",
+      "original_id": "R3",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_F1",
+      "type": "Function",
+      "label": "プロフィール・レビュー表示による信頼性確保",
+      "original_id": "F1",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_F2",
+      "type": "Function",
+      "label": "車の運転（ドライバー提供のライド）",
+      "original_id": "F2",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_F3",
+      "type": "Function",
+      "label": "位置近接によるマッチング",
+      "original_id": "F3",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_F4",
+      "type": "Function",
+      "label": "行先の登録と変更",
+      "original_id": "F4",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_F5",
+      "type": "Function",
+      "label": "移動距離に基づく料金設定",
+      "original_id": "F5",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_F6",
+      "type": "Function",
+      "label": "決済処理",
+      "original_id": "F6",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_F7",
+      "type": "Function",
+      "label": "安全対策（監視・通報・記録）",
+      "original_id": "F7",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_F8",
+      "type": "Function",
+      "label": "データ保存・履歴管理",
+      "original_id": "F8",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_M1",
+      "type": "Means",
+      "label": "プロフィール・レビューを見られる機能",
+      "original_id": "M1",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_M2",
+      "type": "Means",
+      "label": "車の運転提供",
+      "original_id": "M2",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_M3",
+      "type": "Means",
+      "label": "位置情報を用いたマッチング",
+      "original_id": "M3",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_M4",
+      "type": "Means",
+      "label": "行先の登録・変更",
+      "original_id": "M4",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_M5",
+      "type": "Means",
+      "label": "移動距離からの金額算出",
+      "original_id": "M5",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_M6",
+      "type": "Means",
+      "label": "アプリ内決済",
+      "original_id": "M6",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_M7",
+      "type": "Means",
+      "label": "安全対策機能（警察連携・ドラレコ・認証）",
+      "original_id": "M7",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_M8",
+      "type": "Means",
+      "label": "データ保存機能（履歴・証拠の保存）",
+      "original_id": "M8",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_L1",
+      "type": "Resource",
+      "label": "ドライバー",
+      "original_id": "L1",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_L2",
+      "type": "Resource",
+      "label": "ナビ",
+      "original_id": "L2",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_L3",
+      "type": "Resource",
+      "label": "地図",
+      "original_id": "L3",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_L4",
+      "type": "Resource",
+      "label": "位置情報（GPS）",
+      "original_id": "L4",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_L5",
+      "type": "Resource",
+      "label": "クレジットカード",
+      "original_id": "L5",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_L6",
+      "type": "Resource",
+      "label": "決済プラットフォーム",
+      "original_id": "L6",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_L7",
+      "type": "Resource",
+      "label": "警察との連携",
+      "original_id": "L7",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_L8",
+      "type": "Resource",
+      "label": "ドライブレコーダー",
+      "original_id": "L8",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_L9",
+      "type": "Resource",
+      "label": "安全な公証・本人認証",
+      "original_id": "L9",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_05_L10",
+      "type": "Resource",
+      "label": "データベース",
+      "original_id": "L10",
+      "team_id": "team_05"
+    },
+    {
+      "id": "team_06_R1",
+      "type": "Requirement",
+      "label": "気軽に移動できるようにしたい",
+      "original_id": "R1",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_F1",
+      "type": "Function",
+      "label": "バスに安く乗車できるようにする",
+      "original_id": "F1",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_M1",
+      "type": "Means",
+      "label": "バスのポイント利用",
+      "original_id": "M1",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_M2",
+      "type": "Means",
+      "label": "ポイ活のポイントを使う",
+      "original_id": "M2",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_M3",
+      "type": "Means",
+      "label": "リサイクルポイント",
+      "original_id": "M3",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_M4",
+      "type": "Means",
+      "label": "乗り放題チケット",
+      "original_id": "M4",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_M5",
+      "type": "Means",
+      "label": "市営バス",
+      "original_id": "M5",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_M6",
+      "type": "Means",
+      "label": "望む日のとき場所指定で無料にする",
+      "original_id": "M6",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_M7",
+      "type": "Means",
+      "label": "学生やシニア割引",
+      "original_id": "M7",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_M8",
+      "type": "Means",
+      "label": "グループ割引",
+      "original_id": "M8",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_M9",
+      "type": "Means",
+      "label": "ユーザの個人情報を使って割引",
+      "original_id": "M9",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_M10",
+      "type": "Means",
+      "label": "バスにめちゃめちゃ広告を貼る",
+      "original_id": "M10",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_L1",
+      "type": "Resource",
+      "label": "ポイント管理システム",
+      "priority": "高",
+      "original_id": "L1",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_L2",
+      "type": "Resource",
+      "label": "決済システム",
+      "priority": "高",
+      "original_id": "L2",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_L3",
+      "type": "Resource",
+      "label": "提携店舗のQRコード発行",
+      "original_id": "L3",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_L4",
+      "type": "Resource",
+      "label": "デジタルチケット管理",
+      "original_id": "L4",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_L5",
+      "type": "Resource",
+      "label": "キャンペーン管理システム",
+      "original_id": "L5",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_L6",
+      "type": "Resource",
+      "label": "広告を出す企業",
+      "priority": "低",
+      "original_id": "L6",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_L7",
+      "type": "Resource",
+      "label": "パートナー企業との連携割引",
+      "original_id": "L7",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_L8",
+      "type": "Resource",
+      "label": "ペットボトル回収",
+      "original_id": "L8",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_L9",
+      "type": "Resource",
+      "label": "QRコードアプリ",
+      "original_id": "L9",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_06_L10",
+      "type": "Resource",
+      "label": "アカウント管理システム",
+      "original_id": "L10",
+      "team_id": "team_06"
+    },
+    {
+      "id": "team_07_R1",
+      "type": "Requirement",
+      "label": "渋滞や混雑を回避できるものが欲しい",
+      "original_id": "R1",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_F1",
+      "type": "Function",
+      "label": "混雑の少ない経路提示",
+      "original_id": "F1",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_F2",
+      "type": "Function",
+      "label": "渋滞・混雑予測",
+      "original_id": "F2",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_F3",
+      "type": "Function",
+      "label": "過去混雑傾向分析",
+      "original_id": "F3",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_F4",
+      "type": "Function",
+      "label": "リアルタイム混雑状況把握",
+      "original_id": "F4",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_F5",
+      "type": "Function",
+      "label": "人流分散支援",
+      "original_id": "F5",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_F6",
+      "type": "Function",
+      "label": "混雑度可視化",
+      "original_id": "F6",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_F7",
+      "type": "Function",
+      "label": "公共交通混雑連携",
+      "original_id": "F7",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_F8",
+      "type": "Function",
+      "label": "3Dシミュレーション可視化",
+      "original_id": "F8",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_M1",
+      "type": "Means",
+      "label": "少しでも空いている道を提示",
+      "original_id": "M1",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_M2",
+      "type": "Means",
+      "label": "渋滞予想を表示",
+      "original_id": "M2",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_M3",
+      "type": "Means",
+      "label": "過去の傾向をダッシュボード表示",
+      "original_id": "M3",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_M4",
+      "type": "Means",
+      "label": "現在の混雑状況をライブ表示",
+      "original_id": "M4",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_M5",
+      "type": "Means",
+      "label": "行き先(遊ぶ/食べる場所)混雑度表示",
+      "original_id": "M5",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_M6",
+      "type": "Means",
+      "label": "空いている時間帯選択・予約(補完)",
+      "original_id": "M6",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_M7",
+      "type": "Means",
+      "label": "人を分散させるルート案内",
+      "original_id": "M7",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_M8",
+      "type": "Means",
+      "label": "時間帯別混雑通知(補完)",
+      "original_id": "M8",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_M9",
+      "type": "Means",
+      "label": "3Dモデル道路状況シミュレーション",
+      "original_id": "M9",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_L1",
+      "type": "Resource",
+      "label": "GPS",
+      "priority": "高",
+      "original_id": "L1",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_L2",
+      "type": "Resource",
+      "label": "地図(建物内・路地)",
+      "priority": "高",
+      "original_id": "L2",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_L3",
+      "type": "Resource",
+      "label": "バスの状況",
+      "priority": "高",
+      "original_id": "L3",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_L4",
+      "type": "Resource",
+      "label": "周辺の様子データ(景色・人通り)",
+      "priority": "中",
+      "original_id": "L4",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_L5",
+      "type": "Resource",
+      "label": "工事情報",
+      "priority": "中",
+      "original_id": "L5",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_L6",
+      "type": "Resource",
+      "label": "お天気情報",
+      "priority": "中",
+      "original_id": "L6",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_L7",
+      "type": "Resource",
+      "label": "統計情報(履歴)",
+      "priority": "中",
+      "original_id": "L7",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_L8",
+      "type": "Resource",
+      "label": "リアルタイム情報フィード",
+      "priority": "中",
+      "original_id": "L8",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_07_L9",
+      "type": "Resource",
+      "label": "街の3Dデータ",
+      "priority": "低",
+      "original_id": "L9",
+      "team_id": "team_07"
+    },
+    {
+      "id": "team_08_R1",
+      "type": "Requirement",
+      "label": "引っ越してきた地域の情報を一目で把握したい",
+      "original_id": "R1",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_R2",
+      "type": "Requirement",
+      "label": "引っ越してきた時の買い物の手間を減らす",
+      "original_id": "R2",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_F1",
+      "type": "Function",
+      "label": "引っ越してきた町のお店の場所を知る",
+      "original_id": "F1",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_F2",
+      "type": "Function",
+      "label": "必要な日用品をリスト化・確認する",
+      "original_id": "F2",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_F3",
+      "type": "Function",
+      "label": "短期間で効率よく家具や道具を揃えたい",
+      "original_id": "F3",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_F4",
+      "type": "Function",
+      "label": "リスト化した商品と店舗の価格・距離を比較する",
+      "original_id": "F4",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_M1",
+      "type": "Means",
+      "label": "引っ越しに使うお店のスタンプラリー",
+      "original_id": "M1",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_M2",
+      "type": "Means",
+      "label": "引っ越し初期に必要な店舗を案内するアプリ",
+      "original_id": "M2",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_M3",
+      "type": "Means",
+      "label": "周辺の店舗をまとめたマップ",
+      "original_id": "M3",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_M4",
+      "type": "Means",
+      "label": "どんなものが売っているお店なのか把握する",
+      "original_id": "M4",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_M5",
+      "type": "Means",
+      "label": "行政サービスを行えるサイト",
+      "original_id": "M5",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_M6",
+      "type": "Means",
+      "label": "必要な日用品をリスト化する機能",
+      "original_id": "M6",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_M7",
+      "type": "Means",
+      "label": "リスト化した商品と店舗の価格・距離を比較する機能",
+      "original_id": "M7",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_L1",
+      "type": "Resource",
+      "label": "GPS",
+      "priority": "高",
+      "original_id": "L1",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_L2",
+      "type": "Resource",
+      "label": "マップ（インドアマップ）",
+      "priority": "高",
+      "original_id": "L2",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_L3",
+      "type": "Resource",
+      "label": "QRコード",
+      "priority": "中",
+      "original_id": "L3",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_L4",
+      "type": "Resource",
+      "label": "スマホ",
+      "priority": "中",
+      "original_id": "L4",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_L5",
+      "type": "Resource",
+      "label": "AI画像認識技術",
+      "priority": "高",
+      "original_id": "L5",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_L6",
+      "type": "Resource",
+      "label": "音声アシスタント",
+      "priority": "低",
+      "original_id": "L6",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_L8",
+      "type": "Resource",
+      "label": "商品データベース",
+      "priority": "高",
+      "original_id": "L8",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_L9",
+      "type": "Resource",
+      "label": "需要データベース",
+      "priority": "高",
+      "original_id": "L9",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_L10",
+      "type": "Resource",
+      "label": "商品リスト",
+      "priority": "高",
+      "original_id": "L10",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_08_L11",
+      "type": "Resource",
+      "label": "ユーザーの入力情報",
+      "priority": "中",
+      "original_id": "L11",
+      "team_id": "team_08"
+    },
+    {
+      "id": "team_09_R1",
+      "type": "Requirement",
+      "label": "手軽に行ける観光スポットを知りたい",
+      "original_id": "R1",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_F1",
+      "type": "Function",
+      "label": "現在地から近めの観光スポットを紹介",
+      "original_id": "F1",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_F2",
+      "type": "Function",
+      "label": "現在地から観光地までに経路案内",
+      "original_id": "F2",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_F3",
+      "type": "Function",
+      "label": "近場のイベントをメール通知",
+      "original_id": "F3",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_F4",
+      "type": "Function",
+      "label": "観光地を知るためにスクロールする",
+      "original_id": "F4",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_F5",
+      "type": "Function",
+      "label": "移動手段の案内",
+      "original_id": "F5",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_F6",
+      "type": "Function",
+      "label": "口コミを参照する",
+      "original_id": "F6",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_F7",
+      "type": "Function",
+      "label": "飲食・遊び等のカテゴリごとの情報表示",
+      "original_id": "F7",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_M1",
+      "type": "Means",
+      "label": "データ解析による目的地情報提供",
+      "original_id": "M1",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_M2",
+      "type": "Means",
+      "label": "地図データ・距離計算による経路表示",
+      "original_id": "M2",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_M3",
+      "type": "Means",
+      "label": "デバイス上のスクロール・絞り込み機能",
+      "original_id": "M3",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_M4",
+      "type": "Means",
+      "label": "通知機能・位置情報・カレンダー機能",
+      "original_id": "M4",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_M5",
+      "type": "Means",
+      "label": "営業時間・終電情報表示",
+      "original_id": "M5",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_M6",
+      "type": "Means",
+      "label": "ユーザー感想・天気・日時の情報収集",
+      "original_id": "M6",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_M7",
+      "type": "Means",
+      "label": "写真・フィルター機能による絞り込み",
+      "original_id": "M7",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_M8",
+      "type": "Means",
+      "label": "来客数・おすすめ表示・特産品・価格表示・セット提案",
+      "original_id": "M8",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L1a",
+      "type": "Resource",
+      "label": "観光地データベース",
+      "original_id": "L1a",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L1b",
+      "type": "Resource",
+      "label": "目的地メタデータ(評価・人気度・料金等)",
+      "original_id": "L1b",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L2a",
+      "type": "Resource",
+      "label": "現在地データ(GPS座標)",
+      "original_id": "L2a",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L2b",
+      "type": "Resource",
+      "label": "位置履歴データ",
+      "original_id": "L2b",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L3a",
+      "type": "Resource",
+      "label": "地図ベースデータ(道路・建物)",
+      "original_id": "L3a",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L3b",
+      "type": "Resource",
+      "label": "地図付加情報(施設属性・ルート)",
+      "original_id": "L3b",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L4a",
+      "type": "Resource",
+      "label": "データ解析エンジン(観光スポット選定ロジック)",
+      "original_id": "L4a",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L4b",
+      "type": "Resource",
+      "label": "機械学習モデル(ユーザー嗜好に基づく推薦)",
+      "original_id": "L4b",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L5a",
+      "type": "Resource",
+      "label": "距離計算API(徒歩・車・公共交通)",
+      "original_id": "L5a",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L5b",
+      "type": "Resource",
+      "label": "経路探索アルゴリズム(最短経路・混雑回避)",
+      "original_id": "L5b",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L6a",
+      "type": "Resource",
+      "label": "公共交通データ(時刻表・運行情報)",
+      "original_id": "L6a",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L6b",
+      "type": "Resource",
+      "label": "移動手段API(タクシー・シェアリング連携)",
+      "original_id": "L6b",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L7a",
+      "type": "Resource",
+      "label": "モバイルデバイス(スマホ、タブレット)",
+      "original_id": "L7a",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L7b",
+      "type": "Resource",
+      "label": "PC・ブラウザ環境",
+      "original_id": "L7b",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L8a",
+      "type": "Resource",
+      "label": "ネットワーク接続(Wi-Fi、5G)",
+      "original_id": "L8a",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L8b",
+      "type": "Resource",
+      "label": "セキュリティ・認証基盤(OAuth等)",
+      "original_id": "L8b",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L9a",
+      "type": "Resource",
+      "label": "イベント情報データベース",
+      "original_id": "L9a",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L9b",
+      "type": "Resource",
+      "label": "通知配信システム(プッシュ通知・メール)",
+      "original_id": "L9b",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L9c",
+      "type": "Resource",
+      "label": "カレンダー同期API(Google Calendar等)",
+      "original_id": "L9c",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L10a",
+      "type": "Resource",
+      "label": "営業時間データ(店舗・施設)",
+      "original_id": "L10a",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L10b",
+      "type": "Resource",
+      "label": "終電・交通制限データ",
+      "original_id": "L10b",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L11a",
+      "type": "Resource",
+      "label": "天気API(現在・予報)",
+      "original_id": "L11a",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L11b",
+      "type": "Resource",
+      "label": "混雑度データ(人流センサ・SNS)",
+      "original_id": "L11b",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L12a",
+      "type": "Resource",
+      "label": "写真データ(公式・ユーザー投稿)",
+      "original_id": "L12a",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L12b",
+      "type": "Resource",
+      "label": "口コミ・レビュー(テキスト・星評価)",
+      "original_id": "L12b",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L12c",
+      "type": "Resource",
+      "label": "フィルタリングAPI(人気順・カテゴリ順)",
+      "original_id": "L12c",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L13a",
+      "type": "Resource",
+      "label": "特産品データベース",
+      "original_id": "L13a",
+      "team_id": "team_09"
+    },
+    {
+      "id": "team_09_L13b",
+      "type": "Resource",
+      "label": "価格データ・セット提案ロジック",
+      "original_id": "L13b",
+      "team_id": "team_09"
+    }
+  ],
+  "edges": [
+    {
+      "from": "team10_R0",
+      "to": "team10_R1",
+      "rel": "REFINES",
+      "meaning": "登山体験を楽しむことは高尾山をより楽しむ目的の一部。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_R0",
+      "to": "team10_R2",
+      "rel": "REFINES",
+      "meaning": "登山後や周辺観光を楽しむことも全体目的の一部。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_R1",
+      "to": "team10_F1",
+      "rel": "ADDRESSES",
+      "meaning": "登山時に高尾山の理解を深める情報が必要。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_R1",
+      "to": "team10_F2",
+      "rel": "ADDRESSES",
+      "meaning": "現地イベントやAR案内で登山体験を楽しくする。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_R2",
+      "to": "team10_F3",
+      "rel": "ADDRESSES",
+      "meaning": "登頂後の回遊・消費促進にポイント/クーポンが有効。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_R2",
+      "to": "team10_F4",
+      "rel": "ADDRESSES",
+      "meaning": "周辺マップで登山後の行き先を把握。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_R2",
+      "to": "team10_F5",
+      "rel": "ADDRESSES",
+      "meaning": "交通・所要時間が分かれば移動計画が立てやすい。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_R2",
+      "to": "team10_F6",
+      "rel": "ADDRESSES",
+      "meaning": "口コミや特産情報で訪問先を選びやすい。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_F1",
+      "to": "team10_M1",
+      "rel": "SUPPORTED_BY",
+      "meaning": "説明表示で現地情報を提供。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_F2",
+      "to": "team10_M2",
+      "rel": "SUPPORTED_BY",
+      "meaning": "イベント情報表示で最新催しを共有。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_F2",
+      "to": "team10_M3",
+      "rel": "SUPPORTED_BY",
+      "meaning": "AR案内で現地ガイド。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_F3",
+      "to": "team10_M4",
+      "rel": "SUPPORTED_BY",
+      "meaning": "電子スタンプラリーで来訪履歴を可視化。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_F3",
+      "to": "team10_M5",
+      "rel": "SUPPORTED_BY",
+      "meaning": "登攀ポイント付与でゲーミフィケーション。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_F3",
+      "to": "team10_M6",
+      "rel": "SUPPORTED_BY",
+      "meaning": "飲食クーポンで周辺消費を促進。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_F4",
+      "to": "team10_M7",
+      "rel": "SUPPORTED_BY",
+      "meaning": "詳細地図表示で周辺把握。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_F5",
+      "to": "team10_M8",
+      "rel": "SUPPORTED_BY",
+      "meaning": "交通/所要時間表示で移動計画を支援。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_F6",
+      "to": "team10_M9",
+      "rel": "SUPPORTED_BY",
+      "meaning": "口コミ・特産表示で訪問意欲を喚起。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M1",
+      "to": "team10_L1",
+      "rel": "USES",
+      "meaning": "QR読みで説明ページへ誘導。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M1",
+      "to": "team10_L4",
+      "rel": "USES",
+      "meaning": "現地タブレット等で解説表示。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M1",
+      "to": "team10_L8",
+      "rel": "USES",
+      "meaning": "Web上で詳細説明を配信。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M2",
+      "to": "team10_L1",
+      "rel": "USES",
+      "meaning": "イベントサイトへQRリンク。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M2",
+      "to": "team10_L8",
+      "rel": "USES",
+      "meaning": "ウェブサイトでイベント情報を提供。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M2",
+      "to": "team10_L4",
+      "rel": "USES",
+      "meaning": "現地ディスプレイ/タブレットで表示。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M3",
+      "to": "team10_L5",
+      "rel": "USES",
+      "meaning": "ARカードをトリガーに案内表示。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M3",
+      "to": "team10_L6",
+      "rel": "USES",
+      "meaning": "スマホ端末でAR体験。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M3",
+      "to": "team10_L7",
+      "rel": "USES",
+      "meaning": "スマホカメラでARマーカー読取。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M3",
+      "to": "team10_L9",
+      "rel": "USES",
+      "meaning": "AR対応Webアプリ実行。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M4",
+      "to": "team10_L3",
+      "rel": "USES",
+      "meaning": "電子スタンプ機構を利用。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M4",
+      "to": "team10_L6",
+      "rel": "USES",
+      "meaning": "スマホでスタンプ収集管理。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M4",
+      "to": "team10_L9",
+      "rel": "USES",
+      "meaning": "Webアプリでスタンプ履歴保存。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M5",
+      "to": "team10_L6",
+      "rel": "USES",
+      "meaning": "スマホ上でポイント蓄積。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M5",
+      "to": "team10_L12",
+      "rel": "USES",
+      "meaning": "サーバでポイント管理。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M5",
+      "to": "team10_L10",
+      "rel": "USES",
+      "meaning": "サーバ用PCで集計(オンプレ/クラウド可)。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M6",
+      "to": "team10_L6",
+      "rel": "USES",
+      "meaning": "スマホ上でクーポン受取・提示。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M6",
+      "to": "team10_L8",
+      "rel": "USES",
+      "meaning": "ウェブサイト経由でクーポン配布。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M6",
+      "to": "team10_L9",
+      "rel": "USES",
+      "meaning": "ウェブアプリ経由でクーポン配信。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M7",
+      "to": "team10_L13",
+      "rel": "USES",
+      "meaning": "周辺マップデータを表示。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M7",
+      "to": "team10_L14",
+      "rel": "USES",
+      "meaning": "GPSで現在地を取得しマップに表示。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M7",
+      "to": "team10_L8",
+      "rel": "USES",
+      "meaning": "WebマップUIで提供。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M8",
+      "to": "team10_L16",
+      "rel": "USES",
+      "meaning": "交通/所要時間データを参照。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M8",
+      "to": "team10_L14",
+      "rel": "USES",
+      "meaning": "GPS位置から所要時間計算。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M8",
+      "to": "team10_L8",
+      "rel": "USES",
+      "meaning": "Web/アプリUIで時間表示。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M9",
+      "to": "team10_L15",
+      "rel": "USES",
+      "meaning": "口コミ/特産データベースを参照。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M9",
+      "to": "team10_L6",
+      "rel": "USES",
+      "meaning": "スマホで口コミ閲覧。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team10_M9",
+      "to": "team10_L8",
+      "rel": "USES",
+      "meaning": "Webサイトで詳細表示。",
+      "team_id": "team10"
+    },
+    {
+      "from": "team_01_R1",
+      "rel": "ADDRESSES",
+      "to": "team_01_F1",
+      "meaning": "大学側の通知要求は、就職・企業情報を得る機能で対応する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_R1",
+      "rel": "ADDRESSES",
+      "to": "team_01_F3",
+      "meaning": "大学側通知要求は、学生プロフィールの共有を通して支援される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_R2",
+      "rel": "ADDRESSES",
+      "to": "team_01_F1",
+      "meaning": "企業情報提供要求は、企業情報収集機能で対応する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_R2",
+      "rel": "ADDRESSES",
+      "to": "team_01_F3",
+      "meaning": "企業情報提供要求は、プロフィール共有機能で対応する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_R2",
+      "rel": "ADDRESSES",
+      "to": "team_01_F5",
+      "meaning": "企業情報提供要求は、求人活用機能で対応する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_R3",
+      "rel": "ADDRESSES",
+      "to": "team_01_F4",
+      "meaning": "地域アドバンテージ要求は、社会人経験知アクセス機能で対応する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_R3",
+      "rel": "ADDRESSES",
+      "to": "team_01_F6",
+      "meaning": "地域アドバンテージ要求は、地域価値可視化機能で支援する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_R4",
+      "rel": "ADDRESSES",
+      "to": "team_01_F1",
+      "meaning": "新社会人支援要求は、企業情報収集機能で支援する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_R4",
+      "rel": "ADDRESSES",
+      "to": "team_01_F2",
+      "meaning": "新社会人支援要求は、地域企業接点形成機能で支援する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_R4",
+      "rel": "ADDRESSES",
+      "to": "team_01_F3",
+      "meaning": "新社会人支援要求は、プロフィール共有機能で支援する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_R4",
+      "rel": "ADDRESSES",
+      "to": "team_01_F5",
+      "meaning": "新社会人支援要求は、求人活用機能で支援する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_R4",
+      "rel": "ADDRESSES",
+      "to": "team_01_F7",
+      "meaning": "新社会人支援要求は、マッチング機能で支援する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_R5",
+      "rel": "ADDRESSES",
+      "to": "team_01_F4",
+      "meaning": "市民の声活用要求は、社会人経験知アクセスで支援する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_R5",
+      "rel": "ADDRESSES",
+      "to": "team_01_F6",
+      "meaning": "市民の声活用要求は、地域価値可視化機能で支援する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_R5",
+      "rel": "ADDRESSES",
+      "to": "team_01_F8",
+      "meaning": "市民の声活用要求は、企業レビュー評価活用機能で支援する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F1",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M1",
+      "meaning": "企業情報収集機能は八王子特化就活アプリによって実現される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F1",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M2",
+      "meaning": "企業情報収集機能は求人スケジュール表示で補強される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F1",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M5",
+      "meaning": "企業情報収集機能は企業インタビュー記事化で支援される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F1",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M6",
+      "meaning": "企業情報収集機能はSNS発信取り込みで補強される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F2",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M3",
+      "meaning": "企業接点形成は相談イベント・座談会によって支援される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F2",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M11",
+      "meaning": "企業接点形成は双方向掲示板で強化される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F2",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M1",
+      "meaning": "企業接点形成は就活アプリ内で支援される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F3",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M8",
+      "meaning": "学生プロフィール共有はプロフィール作成UIで実現される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F3",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M1",
+      "meaning": "学生プロフィール共有は就活アプリを通じて行われる",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F3",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M9",
+      "meaning": "学生プロフィール共有はLINE公式連携で補完される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F4",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M3",
+      "meaning": "社会人知見アクセスはイベント・座談会で実現される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F4",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M7",
+      "meaning": "社会人知見アクセスはインターン体験記投稿/Q&Aで支援される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F4",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M11",
+      "meaning": "社会人知見アクセスは掲示板機能でも支援される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F5",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M2",
+      "meaning": "求人活用機能はスケジュール表示で強化される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F5",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M7",
+      "meaning": "求人活用機能はインターン体験記で補強される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F5",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M1",
+      "meaning": "求人活用機能は就活アプリで統合される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F6",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M4",
+      "meaning": "地域価値可視化は企業紹介動画配信で行われる",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F6",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M5",
+      "meaning": "地域価値可視化はインタビュー記事で支援される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F6",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M6",
+      "meaning": "地域価値可視化はSNS発信取り込みで実現される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F6",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M7",
+      "meaning": "地域価値可視化は体験記共有で強化される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F7",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M1",
+      "meaning": "マッチング支援は就活アプリを通じて行われる",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F7",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M10",
+      "meaning": "マッチング支援はスタンプ/ポイント動機付けで促進される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F7",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M11",
+      "meaning": "マッチング支援は掲示板機能で補完される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F8",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M6",
+      "meaning": "企業レビューはSNS発信取り込みで活用される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F8",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M7",
+      "meaning": "企業レビューはインターン体験記で活用される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_F8",
+      "rel": "SUPPORTED_BY",
+      "to": "team_01_M11",
+      "meaning": "企業レビューは掲示板で強化される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M1",
+      "rel": "USES",
+      "to": "team_01_IR1",
+      "meaning": "就活アプリは企業データベースを使用する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M1",
+      "rel": "USES",
+      "to": "team_01_IR3",
+      "meaning": "就活アプリは求人イベント情報を使用する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M1",
+      "rel": "USES",
+      "to": "team_01_IR4",
+      "meaning": "就活アプリは学生プロフィール情報を扱う",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M1",
+      "rel": "USES",
+      "to": "team_01_TR1",
+      "meaning": "就活アプリは通知システムを利用する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M1",
+      "rel": "USES",
+      "to": "team_01_TR2",
+      "meaning": "就活アプリはチャット機能を利用する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M1",
+      "rel": "USES",
+      "to": "team_01_TR3",
+      "meaning": "就活アプリは検索機能を利用する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M1",
+      "rel": "USES",
+      "to": "team_01_TR4",
+      "meaning": "就活アプリはマッチングアルゴリズムを利用する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M1",
+      "rel": "USES",
+      "to": "team_01_TR6",
+      "meaning": "就活アプリはUI/UX設計要素を含む",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M1",
+      "rel": "USES",
+      "to": "team_01_TR7",
+      "meaning": "就活アプリはセキュリティ基盤を利用する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M1",
+      "rel": "USES",
+      "to": "team_01_FR1",
+      "meaning": "就活アプリは運営費を必要とする",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M1",
+      "rel": "USES",
+      "to": "team_01_HR5",
+      "meaning": "就活アプリは開発・運営チームに依存する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M2",
+      "rel": "USES",
+      "to": "team_01_IR3",
+      "meaning": "スケジュール表示は求人イベント情報を使う",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M2",
+      "rel": "USES",
+      "to": "team_01_TR1",
+      "meaning": "スケジュール表示は通知システムを利用する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M2",
+      "rel": "USES",
+      "to": "team_01_TR3",
+      "meaning": "スケジュール表示は検索機能を利用する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M2",
+      "rel": "USES",
+      "to": "team_01_TR6",
+      "meaning": "スケジュール表示はUI/UX設計要素を利用する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M3",
+      "rel": "USES",
+      "to": "team_01_HR1",
+      "meaning": "イベントはOB/OG協力者を利用する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M3",
+      "rel": "USES",
+      "to": "team_01_HR2",
+      "meaning": "イベントは地域社会人を利用する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M3",
+      "rel": "USES",
+      "to": "team_01_HR3",
+      "meaning": "イベントは企業担当者を招く",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M3",
+      "rel": "USES",
+      "to": "team_01_PR1",
+      "meaning": "イベントは会場を利用する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M3",
+      "rel": "USES",
+      "to": "team_01_FR1",
+      "meaning": "イベントは運営費を必要とする",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M4",
+      "rel": "USES",
+      "to": "team_01_HR3",
+      "meaning": "企業動画は企業担当者が関与する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M4",
+      "rel": "USES",
+      "to": "team_01_PR2",
+      "meaning": "企業動画は撮影設備を利用する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M4",
+      "rel": "USES",
+      "to": "team_01_TR5",
+      "meaning": "企業動画は動画投稿基盤を利用する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M4",
+      "rel": "USES",
+      "to": "team_01_IR1",
+      "meaning": "企業動画は企業データベースを参照する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M5",
+      "rel": "USES",
+      "to": "team_01_HR3",
+      "meaning": "インタビュー記事は企業担当者が必要",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M5",
+      "rel": "USES",
+      "to": "team_01_HR2",
+      "meaning": "インタビュー記事は地域社会人も関与する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M5",
+      "rel": "USES",
+      "to": "team_01_IR1",
+      "meaning": "インタビュー記事は企業データを参照する",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M5",
+      "rel": "USES",
+      "to": "team_01_IR5",
+      "meaning": "インタビュー記事は地域活動情報を使う",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M6",
+      "rel": "USES",
+      "to": "team_01_TR1",
+      "meaning": "SNS発信取り込みは通知システムを利用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M6",
+      "rel": "USES",
+      "to": "team_01_TR5",
+      "meaning": "SNS発信取り込みは投稿基盤を使う",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M6",
+      "rel": "USES",
+      "to": "team_01_IR1",
+      "meaning": "SNS発信取り込みは企業データを参照",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M6",
+      "rel": "USES",
+      "to": "team_01_IR6",
+      "meaning": "SNS発信取り込みはレビュー投稿データを扱う",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M7",
+      "rel": "USES",
+      "to": "team_01_HR1",
+      "meaning": "体験記投稿はOB/OGが関与",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M7",
+      "rel": "USES",
+      "to": "team_01_HR4",
+      "meaning": "体験記投稿は学生ユーザーが利用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M7",
+      "rel": "USES",
+      "to": "team_01_IR2",
+      "meaning": "体験記投稿はインターン体験談データを使用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M7",
+      "rel": "USES",
+      "to": "team_01_TR5",
+      "meaning": "体験記投稿は動画投稿基盤を利用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M7",
+      "rel": "USES",
+      "to": "team_01_TR2",
+      "meaning": "体験記投稿はチャット機能を使用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M7",
+      "rel": "USES",
+      "to": "team_01_IR6",
+      "meaning": "体験記投稿はレビュー投稿データも扱う",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M8",
+      "rel": "USES",
+      "to": "team_01_IR4",
+      "meaning": "プロフィール作成UIは学生プロフィールデータを利用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M8",
+      "rel": "USES",
+      "to": "team_01_TR6",
+      "meaning": "プロフィール作成UIはUI/UX要素を含む",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M8",
+      "rel": "USES",
+      "to": "team_01_TR7",
+      "meaning": "プロフィール作成UIはセキュリティ基盤を使用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M8",
+      "rel": "USES",
+      "to": "team_01_HR4",
+      "meaning": "プロフィール作成UIは学生ユーザーが利用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M9",
+      "rel": "USES",
+      "to": "team_01_TR8",
+      "meaning": "LINE連携はLINE APIを利用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M9",
+      "rel": "USES",
+      "to": "team_01_TR1",
+      "meaning": "LINE連携は通知システムを利用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M9",
+      "rel": "USES",
+      "to": "team_01_IR3",
+      "meaning": "LINE連携は求人イベント情報を配信",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M10",
+      "rel": "USES",
+      "to": "team_01_TR1",
+      "meaning": "ポイント動機付けは通知システムを利用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M10",
+      "rel": "USES",
+      "to": "team_01_TR6",
+      "meaning": "ポイント動機付けはUI/UX要素を使用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M10",
+      "rel": "USES",
+      "to": "team_01_FR2",
+      "meaning": "ポイント動機付けは広告費を必要とする",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M10",
+      "rel": "USES",
+      "to": "team_01_FR3",
+      "meaning": "ポイント動機付けは助成金を使う",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M11",
+      "rel": "USES",
+      "to": "team_01_TR2",
+      "meaning": "掲示板はチャット機能を利用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M11",
+      "rel": "USES",
+      "to": "team_01_TR5",
+      "meaning": "掲示板は投稿基盤を利用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M11",
+      "rel": "USES",
+      "to": "team_01_IR6",
+      "meaning": "掲示板はレビュー投稿データを扱う",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M11",
+      "rel": "USES",
+      "to": "team_01_HR4",
+      "meaning": "掲示板は学生ユーザーが利用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_M11",
+      "rel": "USES",
+      "to": "team_01_HR3",
+      "meaning": "掲示板は企業担当者も利用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_CN1",
+      "rel": "APPLIES_TO",
+      "to": "team_01_M1",
+      "meaning": "ユーザー安全性制約は就活アプリに適用される",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_CN1",
+      "rel": "APPLIES_TO",
+      "to": "team_01_M8",
+      "meaning": "ユーザー安全性制約はプロフィール作成UIに適用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_CN2",
+      "rel": "APPLIES_TO",
+      "to": "team_01_M1",
+      "meaning": "個人情報保護制約は就活アプリに適用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_CN2",
+      "rel": "APPLIES_TO",
+      "to": "team_01_M8",
+      "meaning": "個人情報保護制約はプロフィール作成UIに適用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_CN2",
+      "rel": "APPLIES_TO",
+      "to": "team_01_M11",
+      "meaning": "個人情報保護制約は掲示板に適用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_CN3",
+      "rel": "APPLIES_TO",
+      "to": "team_01_M1",
+      "meaning": "地域特化制約は就活アプリに適用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_CN3",
+      "rel": "APPLIES_TO",
+      "to": "team_01_M4",
+      "meaning": "地域特化制約は企業動画配信に適用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_01_CN3",
+      "rel": "APPLIES_TO",
+      "to": "team_01_M5",
+      "meaning": "地域特化制約はインタビュー記事化に適用",
+      "team_id": "team_01"
+    },
+    {
+      "from": "team_02_R1",
+      "to": "team_02_F1",
+      "rel": "ADDRESSES",
+      "meaning": "アプリでの予約完結要求は入場料決済の簡略化によって対応される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_R1",
+      "to": "team_02_F2",
+      "rel": "ADDRESSES",
+      "meaning": "アプリでの予約完結要求は施設プランの一括予約・管理で支援される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_R2",
+      "to": "team_02_F3",
+      "rel": "ADDRESSES",
+      "meaning": "一日のプランを決める要求は当日の条件に合わせた調整機能で満たされる",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_R3",
+      "to": "team_02_F4",
+      "rel": "ADDRESSES",
+      "meaning": "自由なアクティビティ要求はスケジュール調整機能で支援される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_R3",
+      "to": "team_02_F5",
+      "rel": "ADDRESSES",
+      "meaning": "自由なアクティビティ要求はトラブル管理機能で支援される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_R3",
+      "to": "team_02_F6",
+      "rel": "ADDRESSES",
+      "meaning": "自由なアクティビティ要求は当日キャンセル代替案機能で支援される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_R3",
+      "to": "team_02_F7",
+      "rel": "ADDRESSES",
+      "meaning": "自由なアクティビティ要求は緊急プラン更新で対応される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_F1",
+      "to": "team_02_M1",
+      "rel": "SUPPORTED_BY",
+      "meaning": "入場料決済の簡略化はアプリ内決済によって実現される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_F2",
+      "to": "team_02_M5",
+      "rel": "SUPPORTED_BY",
+      "meaning": "施設プラン一括管理は子供料金の代理支払によって補強される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_F2",
+      "to": "team_02_M6",
+      "rel": "SUPPORTED_BY",
+      "meaning": "施設プラン一括管理は実家情報からプランを提案する機能で支援される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_F3",
+      "to": "team_02_M4",
+      "rel": "SUPPORTED_BY",
+      "meaning": "条件に合わせた調整は予算に合うプラン提案で補強される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_F3",
+      "to": "team_02_M7",
+      "rel": "SUPPORTED_BY",
+      "meaning": "条件に合わせた調整は年齢層人気プラン把握で支援される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_F3",
+      "to": "team_02_M9",
+      "rel": "SUPPORTED_BY",
+      "meaning": "条件に合わせた調整は天候を加味したプラン提案で実現される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_F3",
+      "to": "team_02_M8",
+      "rel": "SUPPORTED_BY",
+      "meaning": "条件に合わせた調整は遊びたいカテゴリーおすすめで補完される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_F4",
+      "to": "team_02_M10",
+      "rel": "SUPPORTED_BY",
+      "meaning": "スケジュール調整は混雑・渋滞予測で強化される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_F5",
+      "to": "team_02_M11",
+      "rel": "SUPPORTED_BY",
+      "meaning": "トラブル管理は事故・怪我への対応で支援される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_F6",
+      "to": "team_02_M12",
+      "rel": "SUPPORTED_BY",
+      "meaning": "当日キャンセル代替案は代替案提示機能で実現される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_F7",
+      "to": "team_02_M13",
+      "rel": "SUPPORTED_BY",
+      "meaning": "緊急プラン更新は急なプラン変更対応で実現される",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_M1",
+      "to": "team_02_L3",
+      "rel": "USES",
+      "meaning": "アプリ内決済は各決済サービスと連携する",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_M5",
+      "to": "team_02_L3",
+      "rel": "USES",
+      "meaning": "子供料金代理支払は各決済サービスを利用する",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_M6",
+      "to": "team_02_L2",
+      "rel": "USES",
+      "meaning": "実家情報入力によるプラン紹介は各レジャーサービスと連携する",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_M6",
+      "to": "team_02_L8",
+      "rel": "USES",
+      "meaning": "実家情報入力によるプラン紹介は施設のユニバーサルデザイン情報を参照する",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_M4",
+      "to": "team_02_L6",
+      "rel": "USES",
+      "meaning": "予算に合うプラン提案はデータ解析・ターゲット層分析を利用する",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_M7",
+      "to": "team_02_L7",
+      "rel": "USES",
+      "meaning": "年齢層人気プラン把握は家族ユーザーデータを活用する",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_M9",
+      "to": "team_02_L9",
+      "rel": "USES",
+      "meaning": "天候を加味したプラン提案は交通・天気情報を参照する",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_M10",
+      "to": "team_02_L4",
+      "rel": "USES",
+      "meaning": "混雑・渋滞予測はGPS時間管理を利用する",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_M10",
+      "to": "team_02_L9",
+      "rel": "USES",
+      "meaning": "混雑・渋滞予測は交通・天気情報を利用する",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_M11",
+      "to": "team_02_L1",
+      "rel": "USES",
+      "meaning": "事故・怪我対応はGPSで近くの病院情報を利用する",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_M11",
+      "to": "team_02_L5",
+      "rel": "USES",
+      "meaning": "事故・怪我対応は保険サービスを活用する",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_M12",
+      "to": "team_02_L2",
+      "rel": "USES",
+      "meaning": "当日キャンセル時代替案提示はレジャーサービス連携を使用する",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_02_M13",
+      "to": "team_02_L4",
+      "rel": "USES",
+      "meaning": "急なプラン変更はGPS時間管理を利用する",
+      "team_id": "team_02"
+    },
+    {
+      "from": "team_03_R1",
+      "to": "team_03_R2",
+      "rel": "REFINES",
+      "meaning": "子供の安否把握が安全な遊び要求を支える下位要求",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_03_R2",
+      "to": "team_03_F1",
+      "rel": "ADDRESSES",
+      "meaning": "子供の安否把握には位置確認機能が必要",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_03_R2",
+      "to": "team_03_F2",
+      "rel": "ADDRESSES",
+      "meaning": "子供の安否把握には遠隔監視機能が役立つ",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_03_R2",
+      "to": "team_03_F3",
+      "rel": "ADDRESSES",
+      "meaning": "子供の安否把握には画像認識所在通知が役立つ",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_03_F1",
+      "to": "team_03_M1",
+      "rel": "SUPPORTED_BY",
+      "meaning": "位置確認は登録情報で所在判定する手段で実現",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_03_F2",
+      "to": "team_03_M2",
+      "rel": "SUPPORTED_BY",
+      "meaning": "遠隔監視はカメラとネット連携で実現",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_03_F3",
+      "to": "team_03_M5",
+      "rel": "SUPPORTED_BY",
+      "meaning": "画像認識所在通知は画像解析通知手段で実現",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_03_M1",
+      "to": "team_03_L1",
+      "rel": "USES",
+      "meaning": "所在判定はGPS信号を利用",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_03_M1",
+      "to": "team_03_L2",
+      "rel": "USES",
+      "meaning": "所在判定は位置情報DBを参照",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_03_M1",
+      "to": "team_03_L8",
+      "rel": "USES",
+      "meaning": "所在判定は時刻データを利用",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_03_M2",
+      "to": "team_03_L4",
+      "rel": "USES",
+      "meaning": "カメラ連携は監視カメラ映像を利用",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_03_M2",
+      "to": "team_03_L7",
+      "rel": "USES",
+      "meaning": "カメラ連携はインターネット接続を利用",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_03_M2",
+      "to": "team_03_L6",
+      "rel": "USES",
+      "meaning": "カメラ連携は通信セキュリティを要する",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_03_M5",
+      "to": "team_03_L3",
+      "rel": "USES",
+      "meaning": "画像認識通知は子供識別データを利用",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_03_M5",
+      "to": "team_03_L4",
+      "rel": "USES",
+      "meaning": "画像認識通知は監視カメラ映像を入力とする",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_03_M5",
+      "to": "team_03_L2",
+      "rel": "USES",
+      "meaning": "画像認識通知は位置情報DBに記録",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_03_M5",
+      "to": "team_03_L6",
+      "rel": "USES",
+      "meaning": "画像認識通知はセキュリティ保護を要する",
+      "team_id": "team_03"
+    },
+    {
+      "from": "team_04_R1",
+      "to": "team_04_R2",
+      "rel": "REFINES",
+      "meaning": "価格比較や安売り情報提供は、安いものを探す要求を細分化したもの",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_R2",
+      "to": "team_04_F1",
+      "rel": "ADDRESSES",
+      "meaning": "クーポン情報の提示は価格比較・割引を支援する",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_R2",
+      "to": "team_04_F2",
+      "rel": "ADDRESSES",
+      "meaning": "店舗価格情報は安いものを探すために必要",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_R2",
+      "to": "team_04_F3",
+      "rel": "ADDRESSES",
+      "meaning": "SNSやレシピによる料理提案は買い物計画を効率化する",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_R2",
+      "to": "team_04_F4",
+      "rel": "ADDRESSES",
+      "meaning": "セール・イベント情報配信は価格比較に役立つ",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_R2",
+      "to": "team_04_F5",
+      "rel": "ADDRESSES",
+      "meaning": "おすすめスポット案内は効率的な買い物を支援",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_R2",
+      "to": "team_04_F6",
+      "rel": "ADDRESSES",
+      "meaning": "安売り・特売情報収集はお得な購入判断を助ける",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_R2",
+      "to": "team_04_F7",
+      "rel": "ADDRESSES",
+      "meaning": "各店舗のポイント管理は経済的メリットを最適化する",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_F1",
+      "to": "team_04_M1",
+      "rel": "SUPPORTED_BY",
+      "meaning": "クーポン情報提示はアプリで配信される",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_F2",
+      "to": "team_04_M2",
+      "rel": "SUPPORTED_BY",
+      "meaning": "店舗価格情報提供は通知サービスで実現",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_F3",
+      "to": "team_04_M3",
+      "rel": "SUPPORTED_BY",
+      "meaning": "SNSやレシピ提案はSNS映えレシピサービスで提供",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_F4",
+      "to": "team_04_M4",
+      "rel": "SUPPORTED_BY",
+      "meaning": "セール・イベント情報はイベント案内手段で配信",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_F5",
+      "to": "team_04_M5",
+      "rel": "SUPPORTED_BY",
+      "meaning": "おすすめスポット案内は八王子スポット紹介機能で実現",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_F6",
+      "to": "team_04_M6",
+      "rel": "SUPPORTED_BY",
+      "meaning": "安売り・特売情報収集は価格比較サービスで実現",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_F7",
+      "to": "team_04_M7",
+      "rel": "SUPPORTED_BY",
+      "meaning": "ポイント管理は一括管理サービスで実現",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_M1",
+      "to": "team_04_L1",
+      "rel": "USES",
+      "meaning": "クーポン配信はバーコード情報を利用",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_M1",
+      "to": "team_04_L2",
+      "rel": "USES",
+      "meaning": "クーポン配信は過去の価格データを参照",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_M2",
+      "to": "team_04_L3",
+      "rel": "USES",
+      "meaning": "価格通知は店舗情報を利用",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_M2",
+      "to": "team_04_L9",
+      "rel": "USES",
+      "meaning": "価格通知は商品在庫データを参照",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_M2",
+      "to": "team_04_L6",
+      "rel": "USES",
+      "meaning": "価格通知は口コミデータを参考にする",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_M3",
+      "to": "team_04_L4",
+      "rel": "USES",
+      "meaning": "SNSレシピ提案はAIレシピデータを活用",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_M4",
+      "to": "team_04_L3",
+      "rel": "USES",
+      "meaning": "イベント案内は各店舗情報を利用",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_M5",
+      "to": "team_04_L5",
+      "rel": "USES",
+      "meaning": "おすすめスポット案内は位置情報を利用",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_M5",
+      "to": "team_04_L6",
+      "rel": "USES",
+      "meaning": "おすすめスポット案内は口コミデータを利用",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_M6",
+      "to": "team_04_L7",
+      "rel": "USES",
+      "meaning": "価格比較はデータ解析技術を使用",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_M6",
+      "to": "team_04_L2",
+      "rel": "USES",
+      "meaning": "価格比較は過去の価格データを活用",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_04_M7",
+      "to": "team_04_L8",
+      "rel": "USES",
+      "meaning": "ポイント一括管理はポイントカード情報を利用",
+      "team_id": "team_04"
+    },
+    {
+      "from": "team_05_R1",
+      "to": "team_05_R2",
+      "rel": "REFINES",
+      "meaning": "目的地近接マッチが安価で自由な移動手段を可能にする",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_R1",
+      "to": "team_05_R3",
+      "rel": "REFINES",
+      "meaning": "免許証登録が安全なドライバー提供の前提条件",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_R2",
+      "to": "team_05_F1",
+      "rel": "ADDRESSES",
+      "meaning": "信頼性確保がマッチング成立に必要",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_R2",
+      "to": "team_05_F2",
+      "rel": "ADDRESSES",
+      "meaning": "ライド提供が移動の根幹",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_R2",
+      "to": "team_05_F3",
+      "rel": "ADDRESSES",
+      "meaning": "位置近接マッチングが必要",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_R2",
+      "to": "team_05_F4",
+      "rel": "ADDRESSES",
+      "meaning": "行先共有が必要",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_R2",
+      "to": "team_05_F5",
+      "rel": "ADDRESSES",
+      "meaning": "距離に応じた料金が必要",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_R2",
+      "to": "team_05_F6",
+      "rel": "ADDRESSES",
+      "meaning": "料金決済が必要",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_R2",
+      "to": "team_05_F7",
+      "rel": "ADDRESSES",
+      "meaning": "安全対策が必要",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_R2",
+      "to": "team_05_F8",
+      "rel": "ADDRESSES",
+      "meaning": "履歴やデータの保存が必要",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_F1",
+      "to": "team_05_M1",
+      "rel": "SUPPORTED_BY",
+      "meaning": "レビュー閲覧機能で信頼性を提供",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_F2",
+      "to": "team_05_M2",
+      "rel": "SUPPORTED_BY",
+      "meaning": "車の運転が移動を実現",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_F3",
+      "to": "team_05_M3",
+      "rel": "SUPPORTED_BY",
+      "meaning": "GPSマッチングで位置近接を実現",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_F4",
+      "to": "team_05_M4",
+      "rel": "SUPPORTED_BY",
+      "meaning": "行先の登録変更機能で目的地を共有",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_F5",
+      "to": "team_05_M5",
+      "rel": "SUPPORTED_BY",
+      "meaning": "距離計算に基づく料金算出で費用分配",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_F6",
+      "to": "team_05_M6",
+      "rel": "SUPPORTED_BY",
+      "meaning": "アプリ内決済で支払いを実現",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_F7",
+      "to": "team_05_M7",
+      "rel": "SUPPORTED_BY",
+      "meaning": "安全対策機能で事故時対応・証拠確保",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_F8",
+      "to": "team_05_M8",
+      "rel": "SUPPORTED_BY",
+      "meaning": "データ保存で履歴を管理",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_M1",
+      "to": "team_05_L1",
+      "rel": "USES",
+      "meaning": "プロフィール情報はドライバーリソースを参照",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_M1",
+      "to": "team_05_L4",
+      "rel": "USES",
+      "meaning": "レビュー・位置履歴はGPSを参照",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_M2",
+      "to": "team_05_L1",
+      "rel": "USES",
+      "meaning": "ライド提供にはドライバーが必要",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_M2",
+      "to": "team_05_L2",
+      "rel": "USES",
+      "meaning": "運転にはナビを利用",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_M3",
+      "to": "team_05_L3",
+      "rel": "USES",
+      "meaning": "マッチングには地図情報を利用",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_M3",
+      "to": "team_05_L4",
+      "rel": "USES",
+      "meaning": "マッチングにはGPS位置情報を利用",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_M4",
+      "to": "team_05_L4",
+      "rel": "USES",
+      "meaning": "行先登録はGPSを利用",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_M5",
+      "to": "team_05_L4",
+      "rel": "USES",
+      "meaning": "料金算出は位置情報を利用",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_M6",
+      "to": "team_05_L5",
+      "rel": "USES",
+      "meaning": "決済にはクレジットカードが必要",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_M6",
+      "to": "team_05_L6",
+      "rel": "USES",
+      "meaning": "決済プラットフォームを使用",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_M7",
+      "to": "team_05_L7",
+      "rel": "USES",
+      "meaning": "安全対策に警察との連携が必要",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_M7",
+      "to": "team_05_L8",
+      "rel": "USES",
+      "meaning": "ドラレコ記録を利用",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_M7",
+      "to": "team_05_L9",
+      "rel": "USES",
+      "meaning": "本人認証・安全な公証を使用",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_05_M8",
+      "to": "team_05_L10",
+      "rel": "USES",
+      "meaning": "データ保存はデータベースを利用",
+      "team_id": "team_05"
+    },
+    {
+      "from": "team_06_R1",
+      "to": "team_06_F1",
+      "rel": "ADDRESSES",
+      "meaning": "安価なバス利用施策で移動を容易にする",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_F1",
+      "to": "team_06_M1",
+      "rel": "SUPPORTED_BY",
+      "meaning": "バスのポイントを利用した割引",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_F1",
+      "to": "team_06_M2",
+      "rel": "SUPPORTED_BY",
+      "meaning": "ポイ活ポイントを活用して支払い",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_F1",
+      "to": "team_06_M3",
+      "rel": "SUPPORTED_BY",
+      "meaning": "リサイクルポイントをバス料金に転用",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_F1",
+      "to": "team_06_M4",
+      "rel": "SUPPORTED_BY",
+      "meaning": "乗り放題チケットを発行",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_F1",
+      "to": "team_06_M5",
+      "rel": "SUPPORTED_BY",
+      "meaning": "市営バスの利用",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_F1",
+      "to": "team_06_M6",
+      "rel": "SUPPORTED_BY",
+      "meaning": "特定日時・場所で無料乗車",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_F1",
+      "to": "team_06_M7",
+      "rel": "SUPPORTED_BY",
+      "meaning": "学生・シニア割引を適用",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_F1",
+      "to": "team_06_M8",
+      "rel": "SUPPORTED_BY",
+      "meaning": "グループ割引を適用",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_F1",
+      "to": "team_06_M9",
+      "rel": "SUPPORTED_BY",
+      "meaning": "個人情報を活用した割引",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_F1",
+      "to": "team_06_M10",
+      "rel": "SUPPORTED_BY",
+      "meaning": "広告掲示による収益化で料金を下げる",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_M1",
+      "to": "team_06_L1",
+      "rel": "USES",
+      "meaning": "ポイント管理システムを利用",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_M2",
+      "to": "team_06_L2",
+      "rel": "USES",
+      "meaning": "決済システムを利用",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_M2",
+      "to": "team_06_L3",
+      "rel": "USES",
+      "meaning": "提携店舗のQRコードを使用",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_M3",
+      "to": "team_06_L1",
+      "rel": "USES",
+      "meaning": "リサイクルポイントはポイントシステムに連動",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_M3",
+      "to": "team_06_L8",
+      "rel": "USES",
+      "meaning": "ペットボトル回収と連携",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_M4",
+      "to": "team_06_L4",
+      "rel": "USES",
+      "meaning": "デジタルチケット管理を利用",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_M4",
+      "to": "team_06_L10",
+      "rel": "USES",
+      "meaning": "アカウント管理システムで利用者識別",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_M6",
+      "to": "team_06_L4",
+      "rel": "USES",
+      "meaning": "無料乗車にはデジタルチケット管理が必要",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_M7",
+      "to": "team_06_L7",
+      "rel": "USES",
+      "meaning": "パートナー企業割引を利用",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_M8",
+      "to": "team_06_L7",
+      "rel": "USES",
+      "meaning": "パートナー企業割引を利用",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_06_M10",
+      "to": "team_06_L6",
+      "rel": "USES",
+      "meaning": "広告を出す企業と連携",
+      "team_id": "team_06"
+    },
+    {
+      "from": "team_07_R1",
+      "to": "team_07_F1",
+      "rel": "ADDRESSES",
+      "meaning": "混雑の少ない経路が分かれば回避できる",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_R1",
+      "to": "team_07_F2",
+      "rel": "ADDRESSES",
+      "meaning": "渋滞を事前に予測できれば回避しやすい",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_R1",
+      "to": "team_07_F3",
+      "rel": "ADDRESSES",
+      "meaning": "過去傾向を理解して計画に活かす",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_R1",
+      "to": "team_07_F4",
+      "rel": "ADDRESSES",
+      "meaning": "リアルタイム状況を知れば即時回避できる",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_R1",
+      "to": "team_07_F5",
+      "rel": "ADDRESSES",
+      "meaning": "人流を分散させれば混雑が緩和する",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_R1",
+      "to": "team_07_F6",
+      "rel": "ADDRESSES",
+      "meaning": "混雑度を可視化すれば判断しやすい",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_R1",
+      "to": "team_07_F7",
+      "rel": "ADDRESSES",
+      "meaning": "公共交通の混雑も把握できれば総合回避が可能",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_R1",
+      "to": "team_07_F8",
+      "rel": "ADDRESSES",
+      "meaning": "シミュレーションで回避策を検討できる",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_F1",
+      "to": "team_07_M1",
+      "rel": "SUPPORTED_BY",
+      "meaning": "空いている経路を提示して混雑を避ける",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_F1",
+      "to": "team_07_M7",
+      "rel": "SUPPORTED_BY",
+      "meaning": "分散ルート案内で混雑を抑える",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_F2",
+      "to": "team_07_M2",
+      "rel": "SUPPORTED_BY",
+      "meaning": "渋滞予想表示で事前回避を支援",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_F3",
+      "to": "team_07_M3",
+      "rel": "SUPPORTED_BY",
+      "meaning": "過去傾向ダッシュボードで履歴を参照",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_F4",
+      "to": "team_07_M4",
+      "rel": "SUPPORTED_BY",
+      "meaning": "ライブ表示で現在の混雑を把握",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_F4",
+      "to": "team_07_M8",
+      "rel": "SUPPORTED_BY",
+      "meaning": "時間帯通知でリアルタイム変化を知らせる",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_F5",
+      "to": "team_07_M6",
+      "rel": "SUPPORTED_BY",
+      "meaning": "空いている時間帯予約で人流分散",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_F5",
+      "to": "team_07_M7",
+      "rel": "SUPPORTED_BY",
+      "meaning": "分散ルート案内で人流を分ける",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_F5",
+      "to": "team_07_M8",
+      "rel": "SUPPORTED_BY",
+      "meaning": "混雑通知でピークを避ける",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_F6",
+      "to": "team_07_M5",
+      "rel": "SUPPORTED_BY",
+      "meaning": "目的地混雑度表示で判断支援",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_F7",
+      "to": "team_07_M4",
+      "rel": "SUPPORTED_BY",
+      "meaning": "ライブ表示に公共交通混雑を含める",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_F7",
+      "to": "team_07_M5",
+      "rel": "SUPPORTED_BY",
+      "meaning": "目的地近辺公共交通の混雑度も表示",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_F8",
+      "to": "team_07_M9",
+      "rel": "SUPPORTED_BY",
+      "meaning": "3Dモデルで道路状況をシミュレート",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M1",
+      "to": "team_07_L1",
+      "rel": "USES",
+      "meaning": "空いている道提示にGPS位置が必要",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M1",
+      "to": "team_07_L2",
+      "rel": "USES",
+      "meaning": "経路計算に地図データを使用",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M1",
+      "to": "team_07_L5",
+      "rel": "USES",
+      "meaning": "工事を避けるため工事情報を利用",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M1",
+      "to": "team_07_L6",
+      "rel": "USES",
+      "meaning": "天候による渋滞影響を考慮",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M2",
+      "to": "team_07_L5",
+      "rel": "USES",
+      "meaning": "渋滞予測に工事情報を利用",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M2",
+      "to": "team_07_L6",
+      "rel": "USES",
+      "meaning": "天候データを利用",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M2",
+      "to": "team_07_L7",
+      "rel": "USES",
+      "meaning": "過去統計データを利用",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M3",
+      "to": "team_07_L7",
+      "rel": "USES",
+      "meaning": "過去傾向表示に統計データを利用",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M3",
+      "to": "team_07_L3",
+      "rel": "USES",
+      "meaning": "公共交通履歴も分析対象(バス混雑記録)",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M4",
+      "to": "team_07_L1",
+      "rel": "USES",
+      "meaning": "ライブ混雑はGPS位置データを集約",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M4",
+      "to": "team_07_L8",
+      "rel": "USES",
+      "meaning": "リアルタイム情報フィードを使用",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M4",
+      "to": "team_07_L3",
+      "rel": "USES",
+      "meaning": "バス現在状況を取り込む",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M5",
+      "to": "team_07_L4",
+      "rel": "USES",
+      "meaning": "目的地周辺の様子データを表示",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M5",
+      "to": "team_07_L1",
+      "rel": "USES",
+      "meaning": "現在地との距離にGPS使用",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M5",
+      "to": "team_07_L2",
+      "rel": "USES",
+      "meaning": "地図表示を使用",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M6",
+      "to": "team_07_L7",
+      "rel": "USES",
+      "meaning": "時間帯人気度統計を参照",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M6",
+      "to": "team_07_L6",
+      "rel": "USES",
+      "meaning": "天候影響を考慮",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M7",
+      "to": "team_07_L1",
+      "rel": "USES",
+      "meaning": "分散ルート誘導にGPSを使用",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M7",
+      "to": "team_07_L2",
+      "rel": "USES",
+      "meaning": "分散ルート計算に地図を使用",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M7",
+      "to": "team_07_L4",
+      "rel": "USES",
+      "meaning": "人通りデータでルートを調整",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M8",
+      "to": "team_07_L1",
+      "rel": "USES",
+      "meaning": "通知対象ユーザ位置にGPS使用",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M8",
+      "to": "team_07_L8",
+      "rel": "USES",
+      "meaning": "リアルタイム混雑変化フィードを使用",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M9",
+      "to": "team_07_L9",
+      "rel": "USES",
+      "meaning": "3D道路シミュレーションに街の3Dデータを使用",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_07_M9",
+      "to": "team_07_L5",
+      "rel": "USES",
+      "meaning": "工事エリアを3Dモデルに反映",
+      "team_id": "team_07"
+    },
+    {
+      "from": "team_08_R1",
+      "to": "team_08_F1",
+      "rel": "ADDRESSES",
+      "meaning": "地域の店舗位置把握",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_R1",
+      "to": "team_08_F2",
+      "rel": "ADDRESSES",
+      "meaning": "日用品の管理・確認",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_R1",
+      "to": "team_08_F3",
+      "rel": "ADDRESSES",
+      "meaning": "効率的な生活基盤準備",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_R2",
+      "to": "team_08_F2",
+      "rel": "ADDRESSES",
+      "meaning": "買い物の手間削減",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_R2",
+      "to": "team_08_F4",
+      "rel": "ADDRESSES",
+      "meaning": "価格と距離比較で効率化",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_F1",
+      "to": "team_08_M1",
+      "rel": "SUPPORTED_BY",
+      "meaning": "スタンプラリーで店を知る",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_F1",
+      "to": "team_08_M2",
+      "rel": "SUPPORTED_BY",
+      "meaning": "案内アプリで必須店情報を得る",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_F1",
+      "to": "team_08_M3",
+      "rel": "SUPPORTED_BY",
+      "meaning": "周辺マップで店舗を統合",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_F2",
+      "to": "team_08_M6",
+      "rel": "SUPPORTED_BY",
+      "meaning": "リスト化機能で必要品管理",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_F2",
+      "to": "team_08_M7",
+      "rel": "SUPPORTED_BY",
+      "meaning": "比較機能で価格・距離を参照",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_F3",
+      "to": "team_08_M4",
+      "rel": "SUPPORTED_BY",
+      "meaning": "店舗棚情報を把握",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_F3",
+      "to": "team_08_M5",
+      "rel": "SUPPORTED_BY",
+      "meaning": "行政手続きサイトで支援",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_F4",
+      "to": "team_08_M7",
+      "rel": "SUPPORTED_BY",
+      "meaning": "比較で効率的購入計画",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_M1",
+      "to": "team_08_L3",
+      "rel": "USES",
+      "meaning": "スタンプ記録にQRコードを利用",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_M2",
+      "to": "team_08_L4",
+      "rel": "USES",
+      "meaning": "案内アプリはスマホで動作",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_M3",
+      "to": "team_08_L1",
+      "rel": "USES",
+      "meaning": "店舗位置特定にGPS使用",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_M3",
+      "to": "team_08_L2",
+      "rel": "USES",
+      "meaning": "地図情報で統合表示",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_M4",
+      "to": "team_08_L5",
+      "rel": "USES",
+      "meaning": "商品棚情報をAI画像で認識",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_M5",
+      "to": "team_08_L6",
+      "rel": "USES",
+      "meaning": "音声案内で行政情報提供",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_M6",
+      "to": "team_08_L10",
+      "rel": "USES",
+      "meaning": "商品リストで必要品を管理",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_M6",
+      "to": "team_08_L11",
+      "rel": "USES",
+      "meaning": "ユーザー入力でリスト補完",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_M7",
+      "to": "team_08_L8",
+      "rel": "USES",
+      "meaning": "商品データベースを参照",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_08_M7",
+      "to": "team_08_L9",
+      "rel": "USES",
+      "meaning": "需要データベースを参照",
+      "team_id": "team_08"
+    },
+    {
+      "from": "team_09_R1",
+      "to": "team_09_F1",
+      "rel": "ADDRESSES",
+      "meaning": "近くの観光地を探すニーズに対応",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_R1",
+      "to": "team_09_F2",
+      "rel": "ADDRESSES",
+      "meaning": "観光地までの経路を知るニーズ",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_R1",
+      "to": "team_09_F3",
+      "rel": "ADDRESSES",
+      "meaning": "イベント情報を即時受け取りたいニーズ",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_R1",
+      "to": "team_09_F4",
+      "rel": "ADDRESSES",
+      "meaning": "観光候補を比較しながら調べたい",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_R1",
+      "to": "team_09_F5",
+      "rel": "ADDRESSES",
+      "meaning": "移動手段の選択肢を知る",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_R1",
+      "to": "team_09_F6",
+      "rel": "ADDRESSES",
+      "meaning": "口コミ・評価を見たい",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_R1",
+      "to": "team_09_F7",
+      "rel": "ADDRESSES",
+      "meaning": "カテゴリ別で観光スポットを見たい",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_F1",
+      "to": "team_09_M1",
+      "rel": "SUPPORTED_BY",
+      "meaning": "目的地情報を解析・表示",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_F1",
+      "to": "team_09_M2",
+      "rel": "SUPPORTED_BY",
+      "meaning": "地図データで近距離を表示",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_F2",
+      "to": "team_09_M2",
+      "rel": "SUPPORTED_BY",
+      "meaning": "経路と距離を地図上で案内",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_F3",
+      "to": "team_09_M4",
+      "rel": "SUPPORTED_BY",
+      "meaning": "イベント情報を通知機能で配信",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_F4",
+      "to": "team_09_M3",
+      "rel": "SUPPORTED_BY",
+      "meaning": "デバイスでスクロールして探索",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_F5",
+      "to": "team_09_M2",
+      "rel": "SUPPORTED_BY",
+      "meaning": "移動手段を地図と距離計算で案内",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_F6",
+      "to": "team_09_M7",
+      "rel": "SUPPORTED_BY",
+      "meaning": "写真や口コミデータを閲覧",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_F7",
+      "to": "team_09_M8",
+      "rel": "SUPPORTED_BY",
+      "meaning": "来客数やおすすめ情報を提示",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M1",
+      "to": "team_09_L1a",
+      "rel": "USES",
+      "meaning": "観光地データを利用",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M1",
+      "to": "team_09_L1b",
+      "rel": "USES",
+      "meaning": "目的地の人気度・料金情報を参照",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M1",
+      "to": "team_09_L4a",
+      "rel": "USES",
+      "meaning": "観光スポット選定ロジックを使用",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M1",
+      "to": "team_09_L4b",
+      "rel": "USES",
+      "meaning": "ユーザー嗜好の学習モデルを活用",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M2",
+      "to": "team_09_L2a",
+      "rel": "USES",
+      "meaning": "現在地座標を利用",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M2",
+      "to": "team_09_L2b",
+      "rel": "USES",
+      "meaning": "位置履歴からおすすめを算出",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M2",
+      "to": "team_09_L3a",
+      "rel": "USES",
+      "meaning": "地図データを利用",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M2",
+      "to": "team_09_L3b",
+      "rel": "USES",
+      "meaning": "施設属性情報を参照",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M2",
+      "to": "team_09_L5a",
+      "rel": "USES",
+      "meaning": "距離計算APIで移動距離算出",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M2",
+      "to": "team_09_L5b",
+      "rel": "USES",
+      "meaning": "経路探索で最短経路を表示",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M2",
+      "to": "team_09_L6a",
+      "rel": "USES",
+      "meaning": "公共交通データを活用",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M2",
+      "to": "team_09_L6b",
+      "rel": "USES",
+      "meaning": "タクシーやシェアサービス連携",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M3",
+      "to": "team_09_L7a",
+      "rel": "USES",
+      "meaning": "スマホのUIを利用",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M3",
+      "to": "team_09_L7b",
+      "rel": "USES",
+      "meaning": "PC/ブラウザでの表示",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M3",
+      "to": "team_09_L8a",
+      "rel": "USES",
+      "meaning": "インターネット接続",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M3",
+      "to": "team_09_L8b",
+      "rel": "USES",
+      "meaning": "安全な認証基盤",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M4",
+      "to": "team_09_L9a",
+      "rel": "USES",
+      "meaning": "イベントデータを利用",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M4",
+      "to": "team_09_L9b",
+      "rel": "USES",
+      "meaning": "プッシュ通知・メール配信",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M4",
+      "to": "team_09_L9c",
+      "rel": "USES",
+      "meaning": "カレンダー連携API",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M5",
+      "to": "team_09_L10a",
+      "rel": "USES",
+      "meaning": "営業時間データ",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M5",
+      "to": "team_09_L10b",
+      "rel": "USES",
+      "meaning": "終電・交通制限情報",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M6",
+      "to": "team_09_L11a",
+      "rel": "USES",
+      "meaning": "天気APIを利用",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M6",
+      "to": "team_09_L11b",
+      "rel": "USES",
+      "meaning": "混雑度データを利用",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M7",
+      "to": "team_09_L12a",
+      "rel": "USES",
+      "meaning": "写真データを表示",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M7",
+      "to": "team_09_L12b",
+      "rel": "USES",
+      "meaning": "口コミ・レビューを参照",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M7",
+      "to": "team_09_L12c",
+      "rel": "USES",
+      "meaning": "フィルタリングAPIを活用",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M8",
+      "to": "team_09_L13a",
+      "rel": "USES",
+      "meaning": "特産品情報を利用",
+      "team_id": "team_09"
+    },
+    {
+      "from": "team_09_M8",
+      "to": "team_09_L13b",
+      "rel": "USES",
+      "meaning": "価格データやセット提案を生成",
+      "team_id": "team_09"                  
+    }
+  ]
+}                                                                                                                                                           
